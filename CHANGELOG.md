@@ -3,8 +3,11 @@
 ## Unreleased
 
 - Mark password-bearing login commands and QuakeNet `CHALLENGEAUTH` responses as sensitive so that IRCinch redacts them in outgoing and send-error logs. Authentication remains compatible with IRCinch 2.4.6, which can still log those commands.
+- Add Ruby 4.1.0-preview2 to CI matrix
 
-## ircinch-identify 1.7.1 (2026-11-23)
+## ircinch-identify releases
+
+### 1.7.1 (2026-11-23)
 
 - Forked `cinch-identify` as `ircinch-identify`. The gem requires IRCinch 2.4.6 or later and Ruby 3.3 or later. Load it with `require "cinch/plugins/identify"` and register `Cinch::Plugins::Identify`.
 - Fixed the `:identified` event for custom NickServ targets in `nick@host` form. The plugin now uses the same nickname for the login command and for matching the reply.
